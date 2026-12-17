@@ -5,7 +5,7 @@ description: "Set up the LeoFlex AI concierge: tone of voice, channels, greeting
 audience: users
 area: frontend
 language: en
-updated: 2026-12-14
+updated: 2026-12-16
 ---
 
 # AI concierge
@@ -122,8 +122,9 @@ These settings change what the AI may do. If in doubt, leave them unchanged.
 | "Addresses the AI may write to" | E-mail addresses | – | Only to these addresses does the AI pass something on to the team, for example a proof of payment to check. Empty: the AI writes to nobody; handovers only run through the conversation. |
 | "Name in the signature" | "The name of the assistant", "The name of the hotel", "Custom text" | The name of the assistant | What appears for "User name" in the signature when the AI answers. "User e-mail" stays empty in AI replies. With "Custom text", "Sender name" appears (up to 200 characters), for example "Your Alpenblick team". Below it says "The signature will read: …". |
 
-If "apaleo access missing" is shown at the switch "Use the apaleo MCP", the apaleo app of the "AI Concierge" plan is
-not connected. It is connected under "Account" › ["apaleo permissions"](../account/apaleo-permissions.md).
+If "apaleo access missing" is shown at the switch "Use the apaleo MCP", the apaleo MCP is not connected. It is
+connected under "Account" › ["apaleo permissions"](../account/apaleo-permissions.md#the-apaleo-mcp-ai-concierge), in
+the row "apaleo MCP – AI Concierge".
 
 ### Hotels
 

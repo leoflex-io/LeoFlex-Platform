@@ -5,7 +5,7 @@ description: "KI-Concierge von LeoFlex einrichten: Tonfall, Kanäle, Begrüßung
 zielgruppe: anwender
 bereich: frontend
 sprache: de
-stand: 2026-12-14
+stand: 2026-12-16
 ---
 
 # KI-Concierge
@@ -124,8 +124,9 @@ Diese Einstellungen ändern, was die KI tun darf. Im Zweifel unverändert lassen
 | „Adressen, an die die KI schreiben darf“ | E-Mail-Adressen | – | Nur an diese Adressen gibt die KI etwas an das Team weiter, etwa einen Zahlungsbeleg zur Prüfung. Leer: Die KI schreibt niemandem; Übergaben laufen nur über die Unterhaltung. |
 | „Name in der Signatur“ | „Name der KI“, „Name des Hotels“, „Eigener Text“ | Name der KI | Was in der Signatur für „Name des Nutzers“ steht, wenn die KI antwortet. „E-Mail des Nutzers“ bleibt bei Antworten der KI leer. Mit „Eigener Text“ erscheint „Absendername“ (bis 200 Zeichen), zum Beispiel „Ihr Team vom Alpenblick“. Darunter steht „In der Signatur steht dann: …“. |
 
-Steht beim Schalter „apaleo MCP verwenden“ „apaleo-Zugriff fehlt“, ist die apaleo-App des Tarifs „AI Concierge“ nicht
-verbunden. Sie wird unter „Account“ › [„apaleo Berechtigungen“](../account/apaleo-permissions.md) verbunden.
+Steht beim Schalter „apaleo MCP verwenden“ „apaleo-Zugriff fehlt“, ist der apaleo MCP nicht verbunden. Er wird unter
+„Account“ › [„apaleo Berechtigungen“](../account/apaleo-permissions.md#der-apaleo-mcp-ai-concierge) verbunden, in der
+Zeile „apaleo MCP – AI Concierge“.
 
 ### Hotels
 

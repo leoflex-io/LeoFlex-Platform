@@ -5,7 +5,7 @@ description: "Channel Manager mapping: map a portal's rooms and rates to room ca
 audience: users
 area: frontend
 language: en
-updated: 2026-11-27
+updated: 2026-12-16
 ---
 
 # Mapping
@@ -117,6 +117,24 @@ room price is never booked on top.
 
 Tip: Set up the service in apaleo so that its day fits: a final cleaning on the departure day, breakfast daily.
 LeoFlex books the service on the day apaleo provides for it.
+
+### Bookings created directly in Channex
+
+A booking created directly in Channex (channel "Offline") lists each additional service under the name entered there.
+LeoFlex recognises these names, regardless of upper and lower case:
+
+| Name in Channex | Service type in LeoFlex |
+| --- | --- |
+| Breakfast | Breakfast (BREAKFAST) |
+| Cleaning fee | Cleaning fee (CLEANINGFEE) |
+| Parking | Parking (PARKING) |
+| Pet fee | Pet (PET) |
+| Bed linen | Bed linen (BEDLINEN) |
+| Extra bed | Extra bed (EXTRABED) |
+| Baby cot | Baby cot (BABYCOT) |
+
+Do not enter the apaleo code in Channex: the mapping in this tab defines which service is booked in apaleo. Any other
+name, such as "BRKF", is treated like a service without a mapping.
 
 ## Common errors
 

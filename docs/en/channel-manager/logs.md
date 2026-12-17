@@ -5,7 +5,7 @@ description: "Channel Manager task queue and log: background jobs with their sta
 audience: users
 area: frontend
 language: en
-updated: 2026-11-27
+updated: 2026-12-16
 ---
 
 # Log and jobs
@@ -58,6 +58,8 @@ LeoFlex retries a failed job by itself. "Failed" appears only once all attempts 
 | --- | --- |
 | Booking import | Writes a new or changed booking of a portal into apaleo. |
 | VCC payment charge | Charges a virtual credit card, see [Payments](payments.md#virtual-credit-cards). |
+| VCC payment status check | Checks the result of a previous charge with apaleo. The check does not charge the card again. |
+| Add missing booking services | Adds missing extras to a booking. |
 | Booking payment | Posts a payment for a booking. |
 | Booking refund | Refunds after a cancellation, a no-show or a lower amount. |
 | ARI webhook processing | Sends changed prices, availability and restrictions from apaleo to the portals. |

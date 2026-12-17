@@ -5,7 +5,7 @@ description: "Aufgabenqueue und Protokoll des Channel Managers: Aufträge im Hin
 zielgruppe: anwender
 bereich: frontend
 sprache: de
-stand: 2026-11-27
+stand: 2026-12-16
 ---
 
 # Protokoll und Aufträge
@@ -59,6 +59,8 @@ sind.
 | --- | --- |
 | Buchungsimport | Schreibt eine neue oder geänderte Buchung eines Portals nach apaleo. |
 | VCC-Belastung | Belastet eine virtuelle Kreditkarte, siehe [Zahlungen](payments.md#virtuelle-kreditkarten). |
+| VCC-Zahlungsstatus prüfen | Fragt bei apaleo den Stand einer bereits angestoßenen Belastung ab. Die Prüfung löst keine weitere Belastung aus. |
+| Zusatzleistungen nachtragen | Ergänzt fehlende Zusatzleistungen einer Buchung. |
 | Buchungszahlung | Verbucht eine Zahlung zu einer Buchung. |
 | Buchungsrückerstattung | Erstattet nach Storno, No-Show oder niedrigerem Betrag. |
 | ARI-Webhook-Verarbeitung | Sendet geänderte Preise, Verfügbarkeiten und Restriktionen aus apaleo an die Portale. |

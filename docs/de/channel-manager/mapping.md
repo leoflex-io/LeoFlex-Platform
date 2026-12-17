@@ -5,7 +5,7 @@ description: "Mapping im Channel Manager: Zimmer und Raten eines Portals den Zim
 zielgruppe: anwender
 bereich: frontend
 sprache: de
-stand: 2026-11-27
+stand: 2026-12-16
 ---
 
 # Mapping
@@ -120,6 +120,24 @@ laut Portal im Zimmerpreis enthalten ist, bucht LeoFlex nie dazu.
 
 Tipp: Die Leistung in apaleo so anlegen, dass ihr Tag passt: eine Endreinigung am Abreisetag, ein Frühstück täglich.
 LeoFlex bucht die Leistung an dem Tag, den apaleo für sie vorsieht.
+
+### Buchungen, die direkt in Channex angelegt werden
+
+Eine Buchung, die man direkt in Channex anlegt (Kanal „Offline“), führt jede Zusatzleistung unter dem Namen, den man
+dort einträgt. LeoFlex erkennt diese Namen, Groß- und Kleinschreibung egal:
+
+| Name in Channex | Leistungsart in LeoFlex |
+| --- | --- |
+| Breakfast | Frühstück (BREAKFAST) |
+| Cleaning fee | Reinigungsgebühr (CLEANINGFEE) |
+| Parking | Parken (PARKING) |
+| Pet fee | Haustier (PET) |
+| Bed linen | Bettwäsche (BEDLINEN) |
+| Extra bed | Zusatzbett (EXTRABED) |
+| Baby cot | Babybett (BABYCOT) |
+
+Den apaleo-Code trägt man in Channex nicht ein: Welche Leistung in apaleo gebucht wird, legt die Zuordnung in diesem
+Reiter fest. Ein anderer Name, etwa „BRKF“, wird wie eine Leistung ohne Zuordnung behandelt.
 
 ## Häufige Fehler
 
