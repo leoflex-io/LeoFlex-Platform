@@ -5,7 +5,7 @@ description: "Channel Manager einrichten: Reihenfolge und jedes Feld der Einstel
 zielgruppe: anwender
 bereich: frontend
 sprache: de
-stand: 2026-11-27
+stand: 2026-12-21
 ---
 
 # Channel Manager einrichten
@@ -34,12 +34,14 @@ Nach einer Änderung an einem Ratenplan „Stammdaten synchronisieren“ anklick
 ## Ablauf
 
 1. Unter Einstellungen › Channel Manager die Grundeinstellungen und die Preisanpassung prüfen (diese Seite).
-2. Unter Channel Manager › Portale das erste Portal verbinden, siehe [Portale verbinden](portals.md); für Airbnb
+2. Im Extranet des Portals Channex als Channel Manager hinterlegen, siehe
+   [Channex beim Portal freischalten](extranet.md). Für Airbnb entfällt das.
+3. Unter Channel Manager › Portale das erste Portal verbinden, siehe [Portale verbinden](portals.md); für Airbnb
    siehe [Airbnb](airbnb.md).
-3. Im Reiter „Mapping“ des Portals jedem Zimmer und jeder Rate des Portals eine Zimmerkategorie und Rate in apaleo
+4. Im Reiter „Mapping“ des Portals jedem Zimmer und jeder Rate des Portals eine Zimmerkategorie und Rate in apaleo
    zuordnen, siehe [Mapping](mapping.md).
-4. Das Portal aktivieren. LeoFlex fragt nach dem Speichern des Mappings: „Jetzt aktivieren?“.
-5. Gibt es beim Portal schon Buchungen für die Zukunft, sie mit „Zukünftige Reservierungen abrufen“ holen, siehe
+5. Das Portal aktivieren. LeoFlex fragt nach dem Speichern des Mappings: „Jetzt aktivieren?“.
+6. Gibt es beim Portal schon Buchungen für die Zukunft, sie mit „Zukünftige Reservierungen abrufen“ holen, siehe
    [Portale verbinden](portals.md#zukunftige-reservierungen-abrufen).
 
 ## Die Seite „Einstellungen“

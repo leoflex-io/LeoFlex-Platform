@@ -5,7 +5,7 @@ description: "Set up the Channel Manager: the order of the setup and every setti
 audience: users
 area: frontend
 language: en
-updated: 2026-11-27
+updated: 2026-12-21
 ---
 
 # Set up the Channel Manager
@@ -34,12 +34,14 @@ After a change to a rate plan, click "Synchronize master data", see [Basic setti
 ## Steps
 
 1. Under Settings › Channel Manager, check the basic settings and the price adjustment (this page).
-2. Under Channel Manager › Portals, connect the first portal, see [Connect portals](portals.md); for Airbnb see
+2. Set Channex as channel manager in the portal's extranet, see [Enable Channex at the portal](extranet.md). Airbnb
+   does not need this.
+3. Under Channel Manager › Portals, connect the first portal, see [Connect portals](portals.md); for Airbnb see
    [Airbnb](airbnb.md).
-3. In the portal's "Mapping" tab, map every room and every rate of the portal to a room category and rate in apaleo,
+4. In the portal's "Mapping" tab, map every room and every rate of the portal to a room category and rate in apaleo,
    see [Mapping](mapping.md).
-4. Activate the portal. After the mapping is saved, LeoFlex asks: "Activate now?".
-5. If the portal already holds future bookings, fetch them with "Import future reservations", see
+5. Activate the portal. After the mapping is saved, LeoFlex asks: "Activate now?".
+6. If the portal already holds future bookings, fetch them with "Import future reservations", see
    [Connect portals](portals.md#import-future-reservations).
 
 ## The "Settings" page

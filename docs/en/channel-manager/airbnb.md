@@ -5,7 +5,7 @@ description: "Airbnb in the Channel Manager: connect through the Airbnb account,
 audience: users
 area: frontend
 language: en
-updated: 2026-11-27
+updated: 2026-12-21
 ---
 
 # Airbnb
@@ -75,7 +75,7 @@ If the core connection changes the price adjustment, every sharing hotel sends i
 3. Leave the listings of other hotels empty.
 4. Click "Save" (frame 3).
 
-![The "Mapping" tab of "Airbnb - Alpenblick Innsbruck" with four listings. "Apartment with mountain view" is mapped to "Apartment – Flexible · 4 Pers.". Frame 1 marks the listing "Double room in the old town" with its "Rate plan" field = "Double Room Standard – Flexible". Frame 2 marks the note "Mapped at Alpenblick Salzburg." at the listing "Loft on the Salzach". "Family apartment Hungerburg" has no rate. Frame 3 marks the locked button "Save".](bilder/airbnb-mapping.png)
+![The "Mapping" tab of "Airbnb - Alpenblick Innsbruck" with four listings, at the top the link "How do I map listings?". "Apartment with mountain view" is mapped to "Apartment – Flexible · 4 Pers.". Frame 1 marks the listing "Double room in the old town" with its "Rate plan" field = "Double Room Standard – Flexible". Frame 2 marks the note "Mapped at Alpenblick Salzburg." at the listing "Loft on the Salzach". "Family apartment Hungerburg" has no rate. Frame 3 marks the locked button "Save".](bilder/airbnb-mapping.png)
 
 | Area | Meaning |
 | --- | --- |

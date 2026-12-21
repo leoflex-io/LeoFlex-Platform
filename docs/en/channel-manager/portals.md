@@ -5,7 +5,7 @@ description: "Connect portals to the Channel Manager: Booking.com, Expedia, HRS,
 audience: users
 area: frontend
 language: en
-updated: 2026-11-27
+updated: 2026-12-21
 ---
 
 # Connect portals
@@ -18,8 +18,14 @@ in at Airbnb and has a page of its own: [Airbnb](airbnb.md).
 
 - The Channel Manager is booked for the hotel and the hotel is selected in the "Context" field.
 - The hotel has a contract with the portal and knows its hotel ID there.
-- For Booking.com, the channel manager "Channex.io" is activated in the extranet at admin.booking.com. Other portals
-  ask for a similar release; the portal's contact person names it.
+- Channex is set as channel manager in the portal's extranet, see [Enable Channex at the portal](extranet.md). This
+  applies to Booking.com, Expedia, HRS, HyperGuest and Feratel; Airbnb does not need it.
+
+::: warning The previous channel manager is disconnected at once
+As soon as Channex is set in the extranet, the portal disconnects the previous channel manager. Until the portal is
+connected, mapped and activated here, it receives no current prices and availability. Booking.com even deletes them
+until LeoFlex sends them.
+:::
 
 ## The "Portals" page
 
@@ -57,9 +63,11 @@ If a portal reports an error, the text stands in red at the bottom of the card.
    (frame 1).
 4. Click "Connect" (frame 2).
 
-![The dialog "Connect Booking.com". At the top the field "Name" with "Booking.com - Alpenblick Innsbruck". Frame 1 marks the field "Hotel ID" with 1234567, frame 2 the button "Connect".](bilder/portal-connect-booking.png)
+![The dialog "Connect Booking.com". Below the introduction the link "How do I enable Channex at Booking.com?", below it the field "Name" with "Booking.com - Alpenblick Innsbruck". Frame 1 marks the field "Hotel ID" with 1234567, frame 2 the button "Connect".](bilder/portal-connect-booking.png)
 
-"Connect" checks at once whether the portal accepts the hotel ID.
+"Connect" checks at once whether the portal accepts the hotel ID. The link below the introduction, such as "How do I
+enable Channex at Booking.com?", opens the steps for this portal under [Enable Channex at the portal](extranet.md);
+Airbnb has none.
 
 | Field | Required | Values | Default | Meaning |
 | --- | --- | --- | --- | --- |
@@ -193,8 +201,8 @@ If someone deletes the connection outside LeoFlex, the dialog "Portal connection
 
 | Message | Cause | Fix |
 | --- | --- | --- |
-| "Mit diesem Hotel kann keine Verbindung hergestellt werden. Aktivieren Sie bitte unter admin.booking.com den Channelmanager "Channex.io"." | Booking.com does not know Channex for this hotel yet. The message is German in the English interface as well. | Activate "Channex.io" as channel manager in the Booking.com extranet, then connect again. |
-| "Channex rejected the … connection test: …" | The portal rejected the hotel ID, or the hotel is not released there yet. | Check the hotel ID; clarify the release with the portal's contact person. |
+| "Mit diesem Hotel kann keine Verbindung hergestellt werden. Aktivieren Sie bitte unter admin.booking.com den Channelmanager "Channex.io"." | Booking.com does not know Channex for this hotel yet. The message is German in the English interface as well. | Set Channex in the Booking.com extranet, see [Enable Channex at Booking.com](extranet.md#enable-channex-at-booking-com), then connect again. |
+| "Channex rejected the … connection test: …" | The portal rejected the hotel ID, or the hotel is not released there yet. | Check the hotel ID; check the release, see [Enable Channex at the portal](extranet.md). |
 | "This … hotel is already connected in LeoFlex. A hotel can belong to one connection only; remove the other connection first." | This hotel ID already belongs to a connection in LeoFlex, also in another hotel or account. | Disconnect the other connection or check the hotel ID. |
 | "… trades in USD for this hotel, but the property books in EUR. …" | The portal lists the hotel in another currency than apaleo. | Have the portal switch to the hotel's currency. |
 | "For Booking.com the hotel ID currently accepts digits only." | The hotel ID contains letters or other characters. | Enter only the digits of the hotel ID. |
@@ -207,6 +215,7 @@ If someone deletes the connection outside LeoFlex, the dialog "Portal connection
 
 ## Related pages
 
+- [Enable Channex at the portal](extranet.md) – the requirement in the portal's extranet
 - [Mapping](mapping.md) – map rooms and rates
 - [Payments](payments.md) – what the payment switches do
 - [Bookings](bookings.md) – what arrives after activation

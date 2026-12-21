@@ -5,7 +5,7 @@ description: "Channel Manager mapping: map a portal's rooms and rates to room ca
 audience: users
 area: frontend
 language: en
-updated: 2026-12-16
+updated: 2026-12-21
 ---
 
 # Mapping
@@ -31,14 +31,14 @@ The hotel creates the portal's rooms and rates in the portal's extranet. The map
 2. Click the "Mapping" tab. The portal's rooms are listed on the left, each with its rates.
 3. For each room of the portal, choose the room category from apaleo in the "Room types" field.
 
-   ![The "Mapping" tab of "HRS - Alpenblick Innsbruck" with the HRS rooms "Double room" (DZ) and "Single room" (EZ). The "Room types" field of the double room is open and lists the room categories from apaleo: Apartment, Double Room Standard, Double Room Superior, Junior Suite, Single Room. The "Save" button is locked.](bilder/mapping-room-options.png)
+   ![The "Mapping" tab of "HRS - Alpenblick Innsbruck", at the top the link "How do I map rooms and rates?" and "Refresh", below it the HRS rooms "Double room" (DZ) and "Single room" (EZ). The "Room types" field of the double room is open and lists the room categories from apaleo: Apartment, Double Room Standard, Double Room Superior, Junior Suite, Single Room. The "Save" button is locked.](bilder/mapping-room-options.png)
 
 4. The room's rates appear below it. For each rate, choose the rate from apaleo in the "Rate plans" field. The field
    offers only rates of the chosen room category.
 5. Repeat steps 3 and 4 for all rooms. "Save" becomes available only once every room and every rate is mapped.
 6. Click "Save".
 
-![The "Mapping" tab of "Booking.com - Alpenblick Innsbruck", fully mapped. Frame 1 marks the Booking.com room "Double Room" with the number 812345601 and its "Room types" field with "Double Room Standard". Below it the Booking.com rate "Standard Rate" with "Flexible". Frame 2 marks the Booking.com rate "Non-refundable Rate" with the number 24680102 and its "Rate plans" field with "Non-refundable". Below them the rooms "Junior Suite" and "Superior Double Room". Frame 3 marks "Save".](bilder/mapping-booking.png)
+![The "Mapping" tab of "Booking.com - Alpenblick Innsbruck", fully mapped, at the top the link "How do I map rooms and rates?". Frame 1 marks the Booking.com room "Double Room" with the number 812345601 and its "Room types" field with "Double Room Standard". Below it the Booking.com rate "Standard Rate" with "Flexible". Frame 2 marks the Booking.com rate "Non-refundable Rate" with the number 24680102 and its "Rate plans" field with "Non-refundable". Below them the rooms "Junior Suite" and "Superior Double Room". Frame 3 marks "Save".](bilder/mapping-booking.png)
 
 | No. | Area | Meaning |
 | --- | --- | --- |

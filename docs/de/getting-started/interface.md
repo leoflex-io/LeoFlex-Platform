@@ -5,7 +5,7 @@ description: "Die Oberfläche des LeoFlex-Dashboards: Kontext Account oder Hotel
 zielgruppe: anwender
 bereich: frontend
 sprache: de
-stand: 2026-11-27
+stand: 2026-12-21
 ---
 
 # Die Oberfläche des Dashboards
@@ -83,13 +83,17 @@ Die Symbole rechts oben stehen auf jeder Seite.
 
 ### Hilfe-Menü
 
-![Das geöffnete Hilfe-Menü mit den Einträgen „Benutzerhandbuch“, „API Dokumentation“ und „Support anfragen“.](bilder/help-menu.png)
+![Das geöffnete Hilfe-Menü auf der Seite „Module“ mit den Einträgen „Hilfe zu dieser Seite“, „Benutzerhandbuch“, „API Dokumentation“ und „Support anfragen“.](bilder/help-menu.png)
 
 | Eintrag | Wofür |
 | --- | --- |
+| Hilfe zu dieser Seite | Öffnet die Stelle dieser Anleitung, die die offene Seite beschreibt, in einem neuen Fenster. Fehlt auf Seiten, die die Anleitung nicht beschreibt. |
 | Benutzerhandbuch | Öffnet diese Anleitung in einem neuen Fenster, in der Sprache des Dashboards. |
 | API Dokumentation | Die technische Beschreibung der LeoFlex-API für Entwickler. |
 | Support anfragen | Schreibt eine Anfrage an den LeoFlex-Support, wahlweise mit Screenshot. Siehe [Supportanfrage senden](../help/support-request.md). |
+
+In Dialogen und Reitern führen Fragen mit einem Pfeil-Symbol, etwa „Wie werden Zimmer und Raten zugeordnet?“, direkt
+zur passenden Stelle dieser Anleitung.
 
 ### Benutzermenü
 

@@ -5,7 +5,7 @@ description: "Airbnb im Channel Manager: über das Airbnb-Konto verbinden, Inser
 zielgruppe: anwender
 bereich: frontend
 sprache: de
-stand: 2026-11-27
+stand: 2026-12-21
 ---
 
 # Airbnb
@@ -77,7 +77,7 @@ geteilt; ordnen Sie als Nächstes die Listings dieser Unterkunft zu.“
 3. Inserate anderer Hotels bleiben leer.
 4. „Speichern“ anklicken (Rahmen 3).
 
-![Der Reiter „Mapping“ von „Airbnb - Alpenblick Innsbruck“ mit vier Inseraten. „Apartment mit Bergblick“ ist „Apartment – Flexibel · 4 Pers.“ zugeordnet. Rahmen 1 markiert das Inserat „Doppelzimmer Altstadt“ mit seinem Feld „Ratenplan“ = „Doppelzimmer Standard – Flexibel“. Rahmen 2 markiert beim Inserat „Loft an der Salzach“ den Hinweis „Bei Alpenblick Salzburg gemappt.“. „Familienapartment Hungerburg“ hat keine Rate. Rahmen 3 markiert die gesperrte Schaltfläche „Speichern“.](bilder/airbnb-mapping.png)
+![Der Reiter „Mapping“ von „Airbnb - Alpenblick Innsbruck“ mit vier Inseraten, oben der Verweis „Wie werden Inserate zugeordnet?“. „Apartment mit Bergblick“ ist „Apartment – Flexibel · 4 Pers.“ zugeordnet. Rahmen 1 markiert das Inserat „Doppelzimmer Altstadt“ mit seinem Feld „Ratenplan“ = „Doppelzimmer Standard – Flexibel“. Rahmen 2 markiert beim Inserat „Loft an der Salzach“ den Hinweis „Bei Alpenblick Salzburg gemappt.“. „Familienapartment Hungerburg“ hat keine Rate. Rahmen 3 markiert die gesperrte Schaltfläche „Speichern“.](bilder/airbnb-mapping.png)
 
 | Bereich | Bedeutung |
 | --- | --- |

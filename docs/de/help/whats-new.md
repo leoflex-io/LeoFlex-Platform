@@ -5,7 +5,7 @@ description: "Neuerungen in LeoFlex: was sich mit jeder Ausrollung für Hotels �
 zielgruppe: anwender
 bereich: frontend
 sprache: de
-stand: 2026-11-27
+stand: 2026-12-21
 ---
 
 # Neuerungen
@@ -13,6 +13,16 @@ stand: 2026-11-27
 Was sich mit jeder Ausrollung ändert, neueste zuerst. Dieselben Texte stehen als Releases unter
 [github.com/leoflex-io/LeoFlex-Platform](https://github.com/leoflex-io/LeoFlex-Platform/releases); dorthin führt auch
 das Geschenk-Symbol oben im Dashboard.
+
+## 21.12.2026 {#2026-12-21}
+
+- Channel Manager: Die neue Seite [Channex beim Portal freischalten](../channel-manager/extranet.md) beschreibt, wie
+  das Hotel Channex im Extranet von Booking.com, Expedia, HRS, HyperGuest und Feratel als Channel Manager hinterlegt –
+  die Voraussetzung, um ein Portal zu verbinden. Wichtig: Der bisherige Channel Manager wird dabei sofort getrennt.
+- Der Dialog „… verbinden“ führt direkt zu den Schritten des gewählten Portals, der Reiter „Mapping“ zur Anleitung
+  des Mappings.
+- Das Hilfe-Menü hat den Eintrag „Hilfe zu dieser Seite“: Er öffnet die Anleitung genau dort, wo sie die offene Seite
+  beschreibt.
 
 ## 27.11.2026 {#2026-11-27}
 

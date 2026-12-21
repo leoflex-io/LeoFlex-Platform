@@ -5,7 +5,7 @@ description: "Mapping im Channel Manager: Zimmer und Raten eines Portals den Zim
 zielgruppe: anwender
 bereich: frontend
 sprache: de
-stand: 2026-12-16
+stand: 2026-12-21
 ---
 
 # Mapping
@@ -31,7 +31,7 @@ Die Zimmer und Raten des Portals legt das Hotel im Extranet des Portals an. Das 
 2. Den Reiter „Mapping“ anklicken. Links stehen die Zimmer des Portals, je Zimmer seine Raten.
 3. Für jedes Zimmer des Portals im Feld „Zimmertypen“ die Zimmerkategorie aus apaleo wählen.
 
-   ![Der Reiter „Mapping“ von „HRS - Alpenblick Innsbruck“ mit den HRS-Zimmern „Doppelzimmer“ (DZ) und „Einzelzimmer“ (EZ). Das Feld „Zimmertypen“ des Doppelzimmers ist aufgeklappt und zeigt die Zimmerkategorien aus apaleo: Apartment, Doppelzimmer Standard, Doppelzimmer Superior, Einzelzimmer, Junior Suite. Die Schaltfläche „Speichern“ ist gesperrt.](bilder/mapping-room-options.png)
+   ![Der Reiter „Mapping“ von „HRS - Alpenblick Innsbruck“, oben der Verweis „Wie werden Zimmer und Raten zugeordnet?“ und „Aktualisieren“, darunter die HRS-Zimmer „Doppelzimmer“ (DZ) und „Einzelzimmer“ (EZ). Das Feld „Zimmertypen“ des Doppelzimmers ist aufgeklappt und zeigt die Zimmerkategorien aus apaleo: Apartment, Doppelzimmer Standard, Doppelzimmer Superior, Einzelzimmer, Junior Suite. Die Schaltfläche „Speichern“ ist gesperrt.](bilder/mapping-room-options.png)
 
 4. Unter dem Zimmer erscheinen seine Raten. Für jede Rate im Feld „Rate-Pläne“ die Rate aus apaleo wählen. Das Feld
    bietet nur Raten der gewählten Zimmerkategorie an.
@@ -39,7 +39,7 @@ Die Zimmer und Raten des Portals legt das Hotel im Extranet des Portals an. Das 
    zugeordnet ist.
 6. „Speichern“ anklicken.
 
-![Der Reiter „Mapping“ von „Booking.com - Alpenblick Innsbruck“, vollständig zugeordnet. Rahmen 1 markiert das Booking.com-Zimmer „Double Room“ mit der Nummer 812345601 und sein Feld „Zimmertypen“ mit „Doppelzimmer Standard“. Darunter die Booking.com-Rate „Standard Rate“ mit „Flexibel“. Rahmen 2 markiert die Booking.com-Rate „Non-refundable Rate“ mit der Nummer 24680102 und ihr Feld „Rate-Pläne“ mit „Nicht stornierbar“. Darunter die Zimmer „Junior Suite“ und „Superior Double Room“. Rahmen 3 markiert „Speichern“.](bilder/mapping-booking.png)
+![Der Reiter „Mapping“ von „Booking.com - Alpenblick Innsbruck“, vollständig zugeordnet, oben der Verweis „Wie werden Zimmer und Raten zugeordnet?“. Rahmen 1 markiert das Booking.com-Zimmer „Double Room“ mit der Nummer 812345601 und sein Feld „Zimmertypen“ mit „Doppelzimmer Standard“. Darunter die Booking.com-Rate „Standard Rate“ mit „Flexibel“. Rahmen 2 markiert die Booking.com-Rate „Non-refundable Rate“ mit der Nummer 24680102 und ihr Feld „Rate-Pläne“ mit „Nicht stornierbar“. Darunter die Zimmer „Junior Suite“ und „Superior Double Room“. Rahmen 3 markiert „Speichern“.](bilder/mapping-booking.png)
 
 | Nr. | Bereich | Bedeutung |
 | --- | --- | --- |

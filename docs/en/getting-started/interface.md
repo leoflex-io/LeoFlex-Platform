@@ -5,7 +5,7 @@ description: "The LeoFlex dashboard interface: the account or hotel context, the
 audience: users
 area: frontend
 language: en
-updated: 2026-11-27
+updated: 2026-12-21
 ---
 
 # The dashboard interface
@@ -83,13 +83,17 @@ The icons at the top right are on every page.
 
 ### Help menu
 
-![The open help menu with the entries "User guide", "API documentation" and "Request support".](bilder/help-menu.png)
+![The open help menu on the "Modules" page with the entries "Help for this page", "User guide", "API documentation" and "Request support".](bilder/help-menu.png)
 
 | Entry | Purpose |
 | --- | --- |
+| Help for this page | Opens the place in this guide that describes the open page, in a new window. Missing on pages the guide does not describe. |
 | User guide | Opens this guide in a new window, in the language of the dashboard. |
 | API documentation | The technical description of the LeoFlex API for developers. |
 | Request support | Sends a request to LeoFlex support, optionally with a screenshot. See [Send a support request](../help/support-request.md). |
+
+In dialogs and tabs, questions with an arrow icon, such as "How do I map rooms and rates?", lead straight to the
+matching place in this guide.
 
 ### User menu
 

@@ -5,7 +5,7 @@ description: "Portale im Channel Manager verbinden: Booking.com, Expedia, HRS, H
 zielgruppe: anwender
 bereich: frontend
 sprache: de
-stand: 2026-11-27
+stand: 2026-12-21
 ---
 
 # Portale verbinden
@@ -18,8 +18,15 @@ drei Schritten verkaufsbereit: verbinden, Zimmer und Raten zuordnen ([Mapping](m
 
 - Der Channel Manager ist für das Hotel gebucht und das Hotel im Feld „Kontext“ gewählt.
 - Das Hotel hat beim Portal einen Vertrag und kennt seine Hotel-ID dort.
-- Bei Booking.com ist im Extranet unter admin.booking.com der Channel Manager „Channex.io“ aktiviert. Andere Portale
-  verlangen eine vergleichbare Freischaltung; ihr Ansprechpartner beim Portal nennt sie.
+- Channex ist im Extranet des Portals als Channel Manager hinterlegt, siehe
+  [Channex beim Portal freischalten](extranet.md). Das gilt für Booking.com, Expedia, HRS, HyperGuest und Feratel;
+  Airbnb braucht das nicht.
+
+::: warning Der bisherige Channel Manager wird sofort getrennt
+Sobald Channex im Extranet hinterlegt ist, trennt das Portal den bisherigen Channel Manager. Bis das Portal hier
+verbunden, zugeordnet und aktiviert ist, bekommt es keine aktuellen Preise und Verfügbarkeiten. Booking.com löscht
+sie sogar, bis LeoFlex sie sendet.
+:::
 
 ## Die Seite „Portale“
 
@@ -56,9 +63,11 @@ Meldet ein Portal einen Fehler, steht der Text rot unten auf der Karte.
    eintragen (Rahmen 1).
 4. „Verbinden“ anklicken (Rahmen 2).
 
-![Der Dialog „Booking.com verbinden“. Oben das Feld „Name“ mit „Booking.com - Alpenblick Innsbruck“. Rahmen 1 markiert das Feld „Hotel-ID“ mit 1234567, Rahmen 2 die Schaltfläche „Verbinden“.](bilder/portal-connect-booking.png)
+![Der Dialog „Booking.com verbinden“. Unter dem Einleitungstext der Verweis „Wie wird Channex bei Booking.com freigeschaltet?“, darunter das Feld „Name“ mit „Booking.com - Alpenblick Innsbruck“. Rahmen 1 markiert das Feld „Hotel-ID“ mit 1234567, Rahmen 2 die Schaltfläche „Verbinden“.](bilder/portal-connect-booking.png)
 
-LeoFlex prüft mit „Verbinden“ sofort, ob das Portal die Hotel-ID annimmt.
+LeoFlex prüft mit „Verbinden“ sofort, ob das Portal die Hotel-ID annimmt. Der Verweis unter dem Einleitungstext, etwa
+„Wie wird Channex bei Booking.com freigeschaltet?“, öffnet die Schritte dieses Portals unter
+[Channex beim Portal freischalten](extranet.md); bei Airbnb fehlt er.
 
 | Feld | Pflicht | Werte | Vorgabe | Bedeutung |
 | --- | --- | --- | --- | --- |
@@ -194,8 +203,8 @@ löschen?“
 
 | Meldung | Ursache | Abhilfe |
 | --- | --- | --- |
-| „Mit diesem Hotel kann keine Verbindung hergestellt werden. Aktivieren Sie bitte unter admin.booking.com den Channelmanager "Channex.io".“ | Booking.com kennt Channex für dieses Hotel noch nicht. | Im Extranet von Booking.com „Channex.io“ als Channel Manager aktivieren, dann erneut verbinden. |
-| „Channex rejected the … connection test: …“ | Das Portal hat die Hotel-ID abgelehnt oder das Hotel ist dort noch nicht freigeschaltet. | Hotel-ID prüfen; die Freischaltung beim Ansprechpartner des Portals klären. |
+| „Mit diesem Hotel kann keine Verbindung hergestellt werden. Aktivieren Sie bitte unter admin.booking.com den Channelmanager "Channex.io".“ | Booking.com kennt Channex für dieses Hotel noch nicht. | Channex im Extranet von Booking.com hinterlegen, siehe [Booking.com freischalten](extranet.md#booking-com-freischalten), dann erneut verbinden. |
+| „Channex rejected the … connection test: …“ | Das Portal hat die Hotel-ID abgelehnt oder das Hotel ist dort noch nicht freigeschaltet. | Hotel-ID prüfen; die Freischaltung prüfen, siehe [Channex beim Portal freischalten](extranet.md). |
 | „This … hotel is already connected in LeoFlex. A hotel can belong to one connection only; remove the other connection first.“ | Diese Hotel-ID ist schon mit einer Verbindung in LeoFlex verbunden, auch in einem anderen Hotel oder Account. | Die andere Verbindung trennen oder die Hotel-ID prüfen. |
 | „… trades in USD for this hotel, but the property books in EUR. …“ | Das Portal führt das Hotel in einer anderen Währung als apaleo. | Die Währung beim Portal auf die des Hotels umstellen lassen. |
 | „Für Booking.com sind in der Hotel-ID aktuell nur Ziffern zulässig.“ | Die Hotel-ID enthält Buchstaben oder Zeichen. | Nur die Ziffern der Hotel-ID eintragen. |
@@ -210,6 +219,7 @@ Die englischen Meldungen kommen so aus dem System.
 
 ## Verwandte Seiten
 
+- [Channex beim Portal freischalten](extranet.md) – die Voraussetzung im Extranet des Portals
 - [Mapping](mapping.md) – Zimmer und Raten zuordnen
 - [Zahlungen](payments.md) – was die Zahlungsschalter bewirken
 - [Buchungen](bookings.md) – was nach dem Aktivieren ankommt
