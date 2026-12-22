@@ -5,7 +5,7 @@ description: "Channel Manager von LeoFlex: Verfügbarkeiten, Preise und Restrikt
 zielgruppe: anwender
 bereich: frontend
 sprache: de
-stand: 2026-12-21
+stand: 2026-12-22
 ---
 
 # Channel Manager
@@ -20,7 +20,12 @@ Reservierungen nach apaleo. Er wird je Hotel gebucht.
 | --- | --- |
 | [So funktioniert es](how-it-works.md) | Was zwischen apaleo, Channex und den Portalen hin- und hergeht und wann. |
 | [Einrichten](setup.md) | Die Reihenfolge der Einrichtung und jedes Feld der Seite „Einstellungen“ des Channel Managers. |
-| [Channex beim Portal freischalten](extranet.md) | Channex im Extranet von Booking.com, Expedia, HRS, HyperGuest und Feratel als Channel Manager hinterlegen – vor dem Verbinden. |
+| [Channex beim Portal freischalten](extranet.md) | Überblick: wo jedes Portal Channex freischaltet, und die Vorbereitung eines Wechsels. |
+| [Booking.com verbinden](booking-com.md) | Channex im Extranet von Booking.com hinterlegen und das Portal verbinden. |
+| [Expedia verbinden](expedia.md) | Channex in Expedia Partner Central wählen oder den Anbieter wechseln und das Portal verbinden. |
+| [HRS verbinden](hrs.md) | Channex im Hotel Service Portal autorisieren, das Portal verbinden und die Mapping-Regeln von HRS. |
+| [HyperGuest verbinden](hyperguest.md) | Channex bei HyperGuest als ARI-Quelle wählen und das Portal verbinden. |
+| [Feratel verbinden](feratel.md) | Die Schnittstelle zu Channex im feratel WebClient einrichten und das Portal verbinden. |
 | [Portale verbinden](portals.md) | Booking.com, Expedia, HRS, HyperGuest und Feratel verbinden, bearbeiten, deaktivieren und trennen. |
 | [Mapping](mapping.md) | Die Zimmer und Raten eines Portals den Zimmerkategorien und Raten in apaleo zuordnen. |
 | [Buchungen](bookings.md) | Die Buchungsübersicht, die Zimmer einer Buchung, Zuordnung, Storno und No-Show. |

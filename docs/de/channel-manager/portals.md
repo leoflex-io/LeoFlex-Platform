@@ -5,7 +5,7 @@ description: "Portale im Channel Manager verbinden: Booking.com, Expedia, HRS, H
 zielgruppe: anwender
 bereich: frontend
 sprache: de
-stand: 2026-12-21
+stand: 2026-12-22
 ---
 
 # Portale verbinden
@@ -18,9 +18,9 @@ drei Schritten verkaufsbereit: verbinden, Zimmer und Raten zuordnen ([Mapping](m
 
 - Der Channel Manager ist für das Hotel gebucht und das Hotel im Feld „Kontext“ gewählt.
 - Das Hotel hat beim Portal einen Vertrag und kennt seine Hotel-ID dort.
-- Channex ist im Extranet des Portals als Channel Manager hinterlegt, siehe
-  [Channex beim Portal freischalten](extranet.md). Das gilt für Booking.com, Expedia, HRS, HyperGuest und Feratel;
-  Airbnb braucht das nicht.
+- Channex ist beim Portal als Channel Manager hinterlegt, siehe die Seite des Portals:
+  [Booking.com](booking-com.md), [Expedia](expedia.md), [HRS](hrs.md), [HyperGuest](hyperguest.md),
+  [Feratel](feratel.md). Airbnb braucht das nicht.
 
 ::: warning Der bisherige Channel Manager wird sofort getrennt
 Sobald Channex im Extranet hinterlegt ist, trennt das Portal den bisherigen Channel Manager. Bis das Portal hier
@@ -203,7 +203,7 @@ löschen?“
 
 | Meldung | Ursache | Abhilfe |
 | --- | --- | --- |
-| „Mit diesem Hotel kann keine Verbindung hergestellt werden. Aktivieren Sie bitte unter admin.booking.com den Channelmanager "Channex.io".“ | Booking.com kennt Channex für dieses Hotel noch nicht. | Channex im Extranet von Booking.com hinterlegen, siehe [Booking.com freischalten](extranet.md#booking-com-freischalten), dann erneut verbinden. |
+| „Mit diesem Hotel kann keine Verbindung hergestellt werden. Aktivieren Sie bitte unter admin.booking.com den Channelmanager "Channex.io".“ | Booking.com kennt Channex für dieses Hotel noch nicht. | Channex im Extranet von Booking.com hinterlegen, siehe [Booking.com verbinden](booking-com.md), dann erneut verbinden. |
 | „Channex rejected the … connection test: …“ | Das Portal hat die Hotel-ID abgelehnt oder das Hotel ist dort noch nicht freigeschaltet. | Hotel-ID prüfen; die Freischaltung prüfen, siehe [Channex beim Portal freischalten](extranet.md). |
 | „This … hotel is already connected in LeoFlex. A hotel can belong to one connection only; remove the other connection first.“ | Diese Hotel-ID ist schon mit einer Verbindung in LeoFlex verbunden, auch in einem anderen Hotel oder Account. | Die andere Verbindung trennen oder die Hotel-ID prüfen. |
 | „… trades in USD for this hotel, but the property books in EUR. …“ | Das Portal führt das Hotel in einer anderen Währung als apaleo. | Die Währung beim Portal auf die des Hotels umstellen lassen. |
